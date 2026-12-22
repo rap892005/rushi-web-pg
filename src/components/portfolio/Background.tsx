@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import carAsset from "@/assets/top-view-coupe.webp.asset.json";
 
 /** Where the car's top edge sits, as a share of the screen height, at the top of the page. */
 const START = 0.14;
@@ -63,7 +62,7 @@ export function Background() {
         >
           <div className="headlight-beam absolute top-[90%] left-1/2 h-[36vh] w-[210%] -translate-x-1/2" />
           <img
-            src={carAsset.url}
+            src="/top-view-coupe.webp"
             alt=""
             width={504}
             height={1068}
