@@ -1,0 +1,204 @@
+import awsCloudFoundations from "@/assets/certificates/aws-academy-cloud-foundations.pdf.asset.json";
+import nptelIot from "@/assets/certificates/nptel-internet-of-things.pdf.asset.json";
+import nptelJava from "@/assets/certificates/nptel-programming-in-java.pdf.asset.json";
+
+export const LINKEDIN_URL = "https://www.linkedin.com/in/rushi-patel-ce/";
+
+export const typingPhrases = [
+  "AWS Cloud Infrastructure",
+  "Linux & Docker Administration",
+  "Networking & Cloud Troubleshooting",
+] as const;
+
+export type Stat =
+  | { kind: "count"; value: number; suffix: string; label: string }
+  | { kind: "text"; text: string; label: string };
+
+export const stats: Stat[] = [
+  { kind: "count", value: 15, suffix: "+", label: "Hands-on AWS Labs" },
+  { kind: "count", value: 3, suffix: "", label: "Internships" },
+  { kind: "count", value: 3, suffix: "", label: "Certifications" },
+  { kind: "text", text: "ap-south-1", label: "Region" },
+];
+
+export const HERO_BADGE = "Cloud Support & Infrastructure Intern";
+
+export const ABOUT_BIO =
+  "I'm a final-year B.Tech Computer Engineering student at Silver Oak University, Ahmedabad, focused on cloud computing infrastructure, DevOps automation, Linux administration, networking, and Python. Currently completing my 8th-semester Cloud Support & Infrastructure internship at DBMares Private Limited, where I work on practical AWS labs, Docker containerization, and DNS/HTTPS troubleshooting.";
+
+export type Education = { title: string; school: string; note?: string };
+
+export const education: Education[] = [
+  {
+    title: "Bachelor of Technology (B.Tech) in Computer Engineering",
+    school: "Silver Oak University, Ahmedabad, Gujarat",
+    note: "Final Year / 8th Semester",
+  },
+  {
+    title: "Higher Secondary & Secondary Schooling",
+    school: "Shree Sardar Patel and Swami Vivekanand Primary and High School, Ahmedabad, Gujarat",
+  },
+];
+
+export const CONTACT_LINE = "Open to Cloud Support, AWS & Infrastructure discussions.";
+
+export type Experience = {
+  role: string;
+  company: string;
+  period: string;
+  summary: string;
+  tags: string[];
+};
+
+export const experiences: Experience[] = [
+  {
+    role: "Cloud Support & Infrastructure Intern",
+    company: "DBMares Private Limited",
+    period: "Dec 2026 – Present",
+    summary:
+      "Hands-on practical labs across AWS (EC2, VPC, S3, RDS, DynamoDB, IAM, ALB, ASG, CloudFormation, Route 53, CloudFront, Lambda, CloudWatch), Linux server administration, Docker containerization on WSL 2, and DNS/HTTPS diagnostics (nslookup, curl -I).",
+    tags: ["AWS", "Linux", "Docker on WSL 2", "DNS/HTTPS"],
+  },
+  {
+    role: "AI for Sustainability Virtual Intern",
+    company: "1M1B with IBM SkillsBuild",
+    period: "May 2026 – Jun 2026",
+    summary: "Completed a sustainability-focused AI virtual internship project using IBM BOB.",
+    tags: ["AI", "Sustainability", "IBM BOB"],
+  },
+  {
+    role: "Cloud Computing Intern",
+    company: "Codec Technologies Pvt. Ltd.",
+    period: "Jul 2025 – Aug 2025",
+    summary:
+      "Architected a secure AWS VPC and built a Cloud Cost Optimization Dashboard using Grafana and the AWS Cost Explorer API.",
+    tags: ["AWS VPC", "Grafana", "AWS Cost Explorer API"],
+  },
+];
+
+export type ProjectCategory = "cloud" | "software";
+export type ProjectFilter = "all" | ProjectCategory;
+
+export const projectFilters: { id: ProjectFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "cloud", label: "AWS / Cloud" },
+  { id: "software", label: "Software / AI" },
+];
+
+export const categoryLabels: Record<ProjectCategory, string> = {
+  cloud: "AWS / Cloud",
+  software: "Software / AI",
+};
+
+export type Project = {
+  title: string;
+  subtitle?: string;
+  category: ProjectCategory;
+  description: string;
+  tags: string[];
+};
+
+export const projects: Project[] = [
+  {
+    title: "InvenTrack",
+    subtitle: "Full-Stack IT Asset & Subscription Management System",
+    category: "software",
+    description:
+      "Authored an IEEE-formatted research paper and delivered the project presentation at Silver Oak University.",
+    tags: ["Full-Stack", "IEEE Research Paper"],
+  },
+  {
+    title: "Cloud Cost Optimization Dashboard",
+    category: "cloud",
+    description:
+      "Built using the AWS Cost Explorer API and Grafana to visualize cloud spend and identify cost-saving opportunities.",
+    tags: ["AWS Cost Explorer API", "Grafana"],
+  },
+  {
+    title: "15-Day AWS & Docker Infrastructure Lab",
+    category: "cloud",
+    description:
+      "Deployed Apache on Amazon Linux EC2, configured EBS/DLM snapshots, ALB + Auto Scaling, S3 bucket policies and lifecycle rules, CloudFormation YAML stacks, custom VPCs, local Docker Nginx containers on WSL 2, and DNS/HTTPS verification.",
+    tags: ["EC2", "ALB + Auto Scaling", "S3", "CloudFormation", "VPC", "Docker", "WSL 2"],
+  },
+  {
+    title: "Face Detection Smart System",
+    category: "software",
+    description: "Real-time face detection web application built with Python and OpenCV.",
+    tags: ["Python", "OpenCV"],
+  },
+];
+
+export function toProjectFilter(value: string | undefined): ProjectFilter {
+  return value === "cloud" || value === "software" ? value : "all";
+}
+
+export function filterProjects(filter: ProjectFilter): Project[] {
+  return filter === "all" ? projects : projects.filter((p) => p.category === filter);
+}
+
+export type SkillGroupId = "cloud" | "systems" | "networking" | "programming";
+
+export const skillGroups: { id: SkillGroupId; title: string; skills: string[] }[] = [
+  {
+    id: "cloud",
+    title: "AWS & Cloud",
+    skills: [
+      "EC2",
+      "S3",
+      "VPC",
+      "IAM",
+      "RDS",
+      "DynamoDB",
+      "ELB/ALB",
+      "Auto Scaling",
+      "CloudFormation",
+      "Route 53",
+      "CloudFront",
+      "Lambda",
+      "CloudWatch",
+    ],
+  },
+  {
+    id: "systems",
+    title: "Systems & Containers",
+    skills: ["Linux Administration", "Docker", "WSL 2", "PowerShell"],
+  },
+  {
+    id: "networking",
+    title: "Networking & Protocols",
+    skills: [
+      "DNS (A, CNAME)",
+      "HTTP/HTTPS",
+      "SSL/TLS Basics",
+      "TCP/IP",
+      "Security Groups",
+      "nslookup",
+      "curl",
+    ],
+  },
+  {
+    id: "programming",
+    title: "Programming & Tools",
+    skills: ["Python", "Java", "SQL", "Microsoft Excel"],
+  },
+];
+
+/** `certificateUrl` is set only for certificates the owner has uploaded. */
+export type Certification = { name: string; tag: string; certificateUrl?: string };
+
+export const certifications: Certification[] = [
+  { name: "Programming in Java (Elite)", tag: "NPTEL", certificateUrl: nptelJava.url },
+  {
+    name: "Introduction to Internet of Things (Elite - 83%)",
+    tag: "NPTEL",
+    certificateUrl: nptelIot.url,
+  },
+  {
+    name: "AWS Academy Graduate - Cloud Foundations",
+    tag: "Amazon Web Services (AWS)",
+    certificateUrl: awsCloudFoundations.url,
+  },
+];
+
+export const FOOTER_TEXT = "© 2026 Rushi Patel · Cloud Support & Infrastructure";
