@@ -1,6 +1,6 @@
-import awsCloudFoundations from "@/assets/certificates/aws-academy-cloud-foundations.pdf.asset.json";
-import nptelIot from "@/assets/certificates/nptel-internet-of-things.pdf.asset.json";
-import nptelJava from "@/assets/certificates/nptel-programming-in-java.pdf.asset.json";
+const awsCloudFoundations = "/certs/aws-academy-cloud-foundations.pdf";
+const nptelIot = "/certs/nptel-internet-of-things.pdf";
+const nptelJava = "/certs/nptel-programming-in-java.pdf";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/rushi-patel-ce/";
 
