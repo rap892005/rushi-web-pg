@@ -104,13 +104,7 @@ export const projects: Project[] = [
       "Built using the AWS Cost Explorer API and Grafana to visualize cloud spend and identify cost-saving opportunities.",
     tags: ["AWS Cost Explorer API", "Grafana"],
   },
-  {
-    title: "15-Day AWS & Docker Infrastructure Lab",
-    category: "cloud",
-    description:
-      "Deployed Apache on Amazon Linux EC2, configured EBS/DLM snapshots, ALB + Auto Scaling, S3 bucket policies and lifecycle rules, CloudFormation YAML stacks, custom VPCs, local Docker Nginx containers on WSL 2, and DNS/HTTPS verification.",
-    tags: ["EC2", "ALB + Auto Scaling", "S3", "CloudFormation", "VPC", "Docker", "WSL 2"],
-  },
+ 
   {
     title: "Face Detection Smart System",
     category: "software",
@@ -150,11 +144,6 @@ export const skillGroups: { id: SkillGroupId; title: string; skills: string[] }[
     ],
   },
   {
-    id: "systems",
-    title: "Systems & Containers",
-    skills: ["Linux Administration", "Docker", "WSL 2", "PowerShell"],
-  },
-  {
     id: "networking",
     title: "Networking & Protocols",
     skills: [
@@ -166,11 +155,6 @@ export const skillGroups: { id: SkillGroupId; title: string; skills: string[] }[
       "nslookup",
       "curl",
     ],
-  },
-  {
-    id: "programming",
-    title: "Programming & Tools",
-    skills: ["Python", "Java", "SQL", "Microsoft Excel"],
   },
 ];
 
