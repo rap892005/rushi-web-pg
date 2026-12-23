@@ -1,4 +1,5 @@
 export const LINKEDIN_URL = "https://www.linkedin.com/in/rushi-patel-ce/";
+export const EMAIL = "rushiap8905@gmail.com";
 
 export const typingPhrases = [
   "AWS Cloud Infrastructure",
