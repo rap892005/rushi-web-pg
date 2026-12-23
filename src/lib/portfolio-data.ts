@@ -30,16 +30,6 @@ export const education: Education[] = [
   },
 ];
 
-export const CONTACT_LINE = "Open to Cloud Support, AWS & Infrastructure discussions.";
-
-export type Experience = {
-  role: string;
-  company: string;
-  period: string;
-  summary: string;
-  tags: string[];
-};
-
 export const experiences: Experience[] = [
   {
     role: "Cloud Support & Infrastructure Intern",
@@ -55,6 +45,22 @@ export const experiences: Experience[] = [
     period: "May 2026 – Jun 2026",
     summary: "Completed a sustainability-focused AI virtual internship project using IBM BOB.",
     tags: ["AI", "Sustainability", "IBM BOB"],
+  },
+  {
+    role: "Cyber Security Intern",
+    company: "Future Interns",
+    period: "Dec 2025",
+    summary:
+      "Completed a one-month Cyber Security fellowship program (certificate issued Jan 2026).",
+    tags: ["Cyber Security", "Fellowship"],
+  },
+  {
+    role: "Cyber Security Intern",
+    company: "Codec Technologies Pvt. Ltd.",
+    period: "Nov 2025 – Dec 2025",
+    summary:
+      "Completed a one-month AICTE & ICAC approved Cyber Security internship (25 Nov – 25 Dec 2025).",
+    tags: ["Cyber Security", "AICTE/ICAC"],
   },
   {
     role: "Cloud Computing Intern",
