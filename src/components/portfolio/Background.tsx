@@ -62,7 +62,7 @@ export function Background() {
         >
           <div className="headlight-beam absolute top-[90%] left-1/2 h-[36vh] w-[210%] -translate-x-1/2" />
           <img
-            src="/top-view-coupe.webp"
+            src="/coupe.png.png"
             alt=""
             width={504}
             height={1068}
