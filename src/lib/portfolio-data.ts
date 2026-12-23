@@ -13,7 +13,7 @@ export type Stat =
 export const HERO_BADGE = "Cloud Support & Infrastructure Intern";
 
 export const ABOUT_BIO =
-  "I'm a final-year B.Tech Computer Engineering student at Silver Oak University, Ahmedabad, focused on cloud computing infrastructure, DevOps automation, Linux administration, networking, and Python. Currently completing my 8th-semester Cloud Support & Infrastructure internship at DBMares Private Limited, where I work on practical AWS labs, Docker containerization, and DNS/HTTPS troubleshooting.";
+  "I'm a final-year B.Tech Computer Engineering student at Silver Oak University, Ahmedabad, focused on cloud computing infrastructure, DevOps automation, Linux administration, networking, and Python. Currently completing my 8th-semester Cloud Support & Infrastructure internship at DBMares Private Limited, where I work on practical AWS labs, Docker containerization, and DNS/HTTPS troubleshooting. Reach out at rushiap8905@gmail.com.";
 
 export type Education = { title: string; school: string; note?: string };
 
