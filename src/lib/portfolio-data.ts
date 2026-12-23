@@ -1,7 +1,3 @@
-import awsCloudFoundations from "@/assets/certificates/aws-academy-cloud-foundations.pdf.asset.json";
-import nptelIot from "@/assets/certificates/nptel-internet-of-things.pdf.asset.json";
-import nptelJava from "@/assets/certificates/nptel-programming-in-java.pdf.asset.json";
-
 export const LINKEDIN_URL = "https://www.linkedin.com/in/rushi-patel-ce/";
 
 export const typingPhrases = [
@@ -188,16 +184,20 @@ export const skillGroups: { id: SkillGroupId; title: string; skills: string[] }[
 export type Certification = { name: string; tag: string; certificateUrl?: string };
 
 export const certifications: Certification[] = [
-  { name: "Programming in Java (Elite)", tag: "NPTEL", certificateUrl: nptelJava.url },
+  {
+    name: "Programming in Java (Elite)",
+    tag: "NPTEL",
+    certificateUrl: "/certs/nptel-programming-in-java.pdf",
+  },
   {
     name: "Introduction to Internet of Things (Elite - 83%)",
     tag: "NPTEL",
-    certificateUrl: nptelIot.url,
+    certificateUrl: "/certs/nptel-internet-of-thing.pdf",
   },
   {
     name: "AWS Academy Graduate - Cloud Foundations",
     tag: "Amazon Web Services (AWS)",
-    certificateUrl: awsCloudFoundations.url,
+    certificateUrl: "/certs/aws-academy-cloud-foundations.pdf",
   },
 ];
 
