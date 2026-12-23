@@ -10,13 +10,6 @@ export type Stat =
   | { kind: "count"; value: number; suffix: string; label: string }
   | { kind: "text"; text: string; label: string };
 
-export const stats: Stat[] = [
-  { kind: "count", value: 15, suffix: "+", label: "Hands-on AWS Labs" },
-  { kind: "count", value: 3, suffix: "", label: "Internships" },
-  { kind: "count", value: 3, suffix: "", label: "Certifications" },
-  { kind: "text", text: "ap-south-1", label: "Region" },
-];
-
 export const HERO_BADGE = "Cloud Support & Infrastructure Intern";
 
 export const ABOUT_BIO =
@@ -199,6 +192,19 @@ export const certifications: Certification[] = [
     tag: "Amazon Web Services (AWS)",
     certificateUrl: "/certs/aws-academy-cloud-foundations.pdf",
   },
+  // Add more items here as you upload PDFs to public/certs/, e.g.:
+  // {
+  //   name: "Theory of Computation",
+  //   tag: "NPTEL",
+  //   certificateUrl: "/certs/nptel-theory-of-computation.pdf",
+  // },
+];
+
+export const stats: Stat[] = [
+  { kind: "count", value: 15, suffix: "+", label: "Hands-on AWS Labs" },
+  { kind: "count", value: 3, suffix: "", label: "Internships" },
+  { kind: "count", value: certifications.length, suffix: "", label: "Certifications" },
+  { kind: "text", text: "ap-south-1", label: "Region" },
 ];
 
 export const FOOTER_TEXT = "© 2026 Rushi Patel · Cloud Support & Infrastructure";
