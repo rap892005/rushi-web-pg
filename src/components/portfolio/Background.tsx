@@ -62,12 +62,12 @@ export function Background() {
         >
           <div className="headlight-beam absolute top-[90%] left-1/2 h-[36vh] w-[210%] -translate-x-1/2" />
           <img
-            src="/coupe.png.png"
+            src="/coupe.png"
             alt=""
             width={504}
             height={1068}
             fetchPriority="high"
-            className="relative h-auto w-full drop-shadow-[0_0_26px_color-mix(in_oklab,var(--primary)_45%,transparent)]"
+            className="relative z-10 h-auto w-full mix-blend-lighten drop-shadow-[0_0_26px_color-mix(in_oklab,var(--primary)_45%,transparent)]"
           />
         </div>
       </div>
