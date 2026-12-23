@@ -1,5 +1,6 @@
+import { Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CONTACT_LINE, FOOTER_TEXT, LINKEDIN_URL } from "@/lib/portfolio-data";
+import { CONTACT_LINE, EMAIL, FOOTER_TEXT, LINKEDIN_URL } from "@/lib/portfolio-data";
 import { LinkedInIcon } from "./icons";
 import { Reveal } from "./Reveal";
 
@@ -23,12 +24,20 @@ export function Contact() {
               <p className="mx-auto mt-5 max-w-xl text-muted-foreground sm:text-lg">
                 {CONTACT_LINE}
               </p>
-              <Button asChild variant="glow" size="xl" className="mt-9">
-                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-                  <LinkedInIcon />
-                  Connect on LinkedIn
-                </a>
-              </Button>
+              <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+                <Button asChild variant="glow" size="xl">
+                  <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+                    <LinkedInIcon />
+                    Connect on LinkedIn
+                  </a>
+                </Button>
+                <Button asChild variant="outline" size="xl">
+                  <a href={`mailto:${EMAIL}`}>
+                    <Mail className="size-4" aria-hidden="true" />
+                    {EMAIL}
+                  </a>
+                </Button>
+              </div>
             </div>
           </div>
         </Reveal>
