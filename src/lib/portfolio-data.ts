@@ -225,4 +225,25 @@ export const certifications: Certification[] = [
   {
     name: "Cyber Security Internship (Dec 2025)",
     tag: "Future Interns",
-    certificateUrl: "/certs/future
+    certificateUrl: "/certs/future-interns-cyber-security.pdf",
+  },
+  {
+    name: "AI + Sustainability Virtual Internship (May 2026)",
+    tag: "1M1B · IBM SkillsBuild",
+    certificateUrl: "/certs/ibm-1m1b-ai-sustainability.pdf",
+  },
+  {
+    name: "Treasure Hunt – Kalpvruksh 2.0",
+    tag: "Silver Oak University",
+    certificateUrl: "/certs/kalpvruksh-treasure-hunt.pdf",
+  },
+];
+
+export const stats: Stat[] = [
+  { kind: "count", value: 15, suffix: "+", label: "Hands-on AWS Labs" },
+  { kind: "count", value: 3, suffix: "", label: "Internships" },
+  { kind: "count", value: certifications.length, suffix: "", label: "Certifications" },
+  { kind: "text", text: "ap-south-1", label: "Region" },
+];
+
+export const FOOTER_TEXT = "© 2026 Rushi Patel · Cloud Support & Infrastructure";
