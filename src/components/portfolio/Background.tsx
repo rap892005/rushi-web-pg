@@ -57,17 +57,17 @@ export function Background() {
         <div
           ref={carRef}
           data-testid="scroll-car"
-          className="absolute top-0 left-1/2 w-[clamp(92px,11vw,168px)] opacity-70 sm:opacity-100 transition-transform duration-200 ease-out will-change-transform"
+          className="absolute top-0 left-1/2 w-[clamp(150px,18vw,250px)] opacity-70 sm:opacity-100 transition-transform duration-200 ease-out will-change-transform"
           style={{ transform: `translate3d(-50%, ${START * 100}vh, 0)` }}
         >
-          <div className="headlight-beam absolute top-[90%] left-1/2 h-[36vh] w-[210%] -translate-x-1/2" />
+          <div className="headlight-beam absolute top-[92%] left-1/2 h-[36vh] w-[115%] -translate-x-1/2" />
           <img
             src="/coupe.png"
             alt=""
             width={504}
             height={1068}
             fetchPriority="high"
-            className="relative z-10 h-auto w-full mix-blend-lighten drop-shadow-[0_0_26px_color-mix(in_oklab,var(--primary)_45%,transparent)]"
+            className="relative z-10 h-auto w-full rotate-180 mix-blend-lighten drop-shadow-[0_0_26px_color-mix(in_oklab,var(--primary)_45%,transparent)]"
           />
         </div>
       </div>
